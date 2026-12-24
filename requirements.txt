@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+google-genai>=2.0.0
+psycopg2-binary>=2.9.0
+sqlglot>=25.0.0
+pandas>=2.2.0
+python-dotenv>=1.0.0
